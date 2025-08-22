@@ -131,6 +131,127 @@
         box-shadow: 0 6px 20px rgba(116, 185, 255, 0.6);
     }
 
+    .league-card {
+        background: rgba(255, 255, 255, 0.1);
+        border-radius: 8px;
+        padding: 15px;
+        margin-bottom: 10px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        border: 2px solid transparent;
+    }
+
+    .league-card:hover {
+        background: rgba(255, 255, 255, 0.15);
+        border-color: #ffd700;
+        transform: translateY(-1px);
+    }
+
+    .league-card.selected {
+        border-color: #ffd700;
+        background: rgba(255, 215, 0, 0.2);
+    }
+
+    .league-name {
+        font-weight: 600;
+        font-size: 1.1em;
+        margin-bottom: 5px;
+    }
+
+    .league-details {
+        opacity: 0.8;
+        font-size: 0.9em;
+    }
+
+    .analysis-grid {
+        display: grid;
+        gap: 15px;
+        margin-top: 20px;
+    }
+
+    .stat-card {
+        background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.05));
+        padding: 15px;
+        border-radius: 8px;
+        border-left: 4px solid #ffd700;
+    }
+
+    .stat-title {
+        font-size: 0.9em;
+        opacity: 0.8;
+        margin-bottom: 5px;
+    }
+
+    .stat-value {
+        font-size: 1.4em;
+        font-weight: 600;
+        color: #ffd700;
+    }
+
+    .player-list {
+        max-height: 300px;
+        overflow-y: auto;
+    }
+
+    .player-item {
+        background: rgba(255, 255, 255, 0.05);
+        padding: 12px;
+        margin-bottom: 8px;
+        border-radius: 6px;
+        border-left: 3px solid #ffd700;
+    }
+
+    .player-name {
+        font-weight: 600;
+        margin-bottom: 3px;
+    }
+
+    .player-details {
+        font-size: 0.9em;
+        opacity: 0.8;
+    }
+
+    .loading {
+        text-align: center;
+        padding: 40px;
+        opacity: 0.7;
+    }
+
+    .spinner {
+        border: 4px solid rgba(255, 255, 255, 0.3);
+        border-top: 4px solid #ffd700;
+        border-radius: 50%;
+        width: 40px;
+        height: 40px;
+        animation: spin 1s linear infinite;
+        margin: 0 auto 20px;
+    }
+
+    @keyframes spin {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+    }
+
+    .error {
+        background: rgba(255, 107, 107, 0.2);
+        border: 1px solid #ff6b6b;
+        padding: 15px;
+        border-radius: 8px;
+        margin-bottom: 20px;
+    }
+
+    .success {
+        background: rgba(0, 184, 148, 0.2);
+        border: 1px solid #00b894;
+        padding: 15px;
+        border-radius: 8px;
+        margin-bottom: 20px;
+    }
+
+    .hidden {
+        display: none;
+    }
+
     .custom-rules {
         background: linear-gradient(135deg, rgba(255, 215, 0, 0.2), rgba(255, 193, 7, 0.1));
         border: 2px solid rgba(255, 215, 0, 0.3);
@@ -161,101 +282,6 @@
         font-weight: bold;
     }
 
-    .strategy-grid {
-        display: grid;
-        gap: 15px;
-        margin-top: 20px;
-    }
-
-    .strategy-card {
-        background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.05));
-        padding: 20px;
-        border-radius: 10px;
-        border-left: 4px solid #ffd700;
-    }
-
-    .strategy-title {
-        font-size: 1.2em;
-        font-weight: 600;
-        color: #ffd700;
-        margin-bottom: 10px;
-    }
-
-    .strategy-desc {
-        opacity: 0.9;
-        line-height: 1.5;
-        margin-bottom: 10px;
-    }
-
-    .strategy-value {
-        background: rgba(255, 215, 0, 0.2);
-        padding: 8px 12px;
-        border-radius: 5px;
-        font-size: 0.9em;
-        font-weight: 600;
-    }
-
-    .player-tier {
-        background: rgba(255, 255, 255, 0.05);
-        padding: 15px;
-        border-radius: 8px;
-        margin-bottom: 15px;
-        border-left: 4px solid #ffd700;
-    }
-
-    .tier-title {
-        font-weight: 600;
-        color: #ffd700;
-        margin-bottom: 8px;
-    }
-
-    .tier-players {
-        font-size: 0.9em;
-        opacity: 0.9;
-        line-height: 1.4;
-    }
-
-    .warning {
-        background: rgba(255, 193, 7, 0.2);
-        border: 2px solid #ffc107;
-        padding: 15px;
-        border-radius: 8px;
-        margin-bottom: 20px;
-    }
-
-    .calculator {
-        background: rgba(255, 255, 255, 0.05);
-        padding: 20px;
-        border-radius: 10px;
-        margin-bottom: 20px;
-    }
-
-    .calc-input {
-        display: flex;
-        align-items: center;
-        margin-bottom: 15px;
-        gap: 10px;
-    }
-
-    .calc-input input {
-        width: 80px;
-        padding: 8px;
-        border: 1px solid rgba(255, 255, 255, 0.3);
-        border-radius: 5px;
-        background: rgba(255, 255, 255, 0.1);
-        color: white;
-        text-align: center;
-    }
-
-    .calc-result {
-        background: rgba(255, 215, 0, 0.2);
-        padding: 15px;
-        border-radius: 5px;
-        text-align: center;
-        font-size: 1.1em;
-        font-weight: 600;
-    }
-
     @media (max-width: 480px) {
         .container {
             padding: 15px;
@@ -283,12 +309,6 @@
         </div>
 
 ```
-    <!-- API Connection Warning -->
-    <div class="warning">
-        <h3>⚠️ Note About Sleeper Integration</h3>
-        <p>This app needs to be hosted on a web server to connect to Sleeper's API. For now, use the manual analysis tools below, or I can help you set up proper hosting.</p>
-    </div>
-
     <!-- Custom Rules Display -->
     <div class="custom-rules">
         <h3 style="color: #ffd700; margin-bottom: 15px;">🎯 Your League's Custom Rules</h3>
@@ -314,171 +334,400 @@
         </div>
     </div>
 
-    <!-- Point Calculator -->
-    <div class="section">
-        <h2>🧮 Custom Points Calculator</h2>
-        <div class="calculator">
-            <h4 style="color: #ffd700; margin-bottom: 15px;">Tight End Bonus Calculator</h4>
-            <div class="calc-input">
-                <label>Receptions:</label>
-                <input type="number" id="teReceptions" value="5" min="0" onchange="calculateTEPoints()">
-                <span>× 15 bonus points</span>
-            </div>
-            <div class="calc-result" id="teResult">75 extra points per week!</div>
-            
-            <h4 style="color: #ffd700; margin: 20px 0 15px;">Big Play Calculator</h4>
-            <div class="calc-input">
-                <label>60+ Yard Plays:</label>
-                <input type="number" id="bigPlays" value="1" min="0" onchange="calculateBigPlayPoints()">
-                <span>× 15 bonus points</span>
-            </div>
-            <div class="calc-result" id="bigPlayResult">15 extra points per big play!</div>
+    <!-- User Input Section -->
+    <div id="loginSection" class="section">
+        <h2>🔑 Connect to Sleeper</h2>
+        <div class="input-group">
+            <label for="username">Sleeper Username</label>
+            <input type="text" id="username" placeholder="Enter your Sleeper username">
         </div>
+        <button class="btn" onclick="loadUserData()">Connect Account</button>
     </div>
 
-    <!-- Draft Strategy -->
-    <div class="section">
-        <h2>🎯 Optimal Draft Strategy</h2>
-        <div class="strategy-grid">
-            <div class="strategy-card">
-                <div class="strategy-title">Round 1-2: Elite Tight Ends</div>
-                <div class="strategy-desc">Travis Kelce and Mark Andrews become RB1/WR1 value with +15 per catch</div>
-                <div class="strategy-value">Value: 75-90 extra points per week</div>
-            </div>
-            
-            <div class="strategy-card">
-                <div class="strategy-title">Round 3-5: Big Play WRs</div>
-                <div class="strategy-desc">Target deep threats who regularly get 60+ yard plays</div>
-                <div class="strategy-value">Value: 15-45 extra points per week</div>
-            </div>
-            
-            <div class="strategy-card">
-                <div class="strategy-title">Late Rounds: Multiple TEs</div>
-                <div class="strategy-desc">Hoard TEs for trade leverage and bye weeks</div>
-                <div class="strategy-value">Strategy: Corner the TE market</div>
-            </div>
-        </div>
+    <!-- League Selection -->
+    <div id="leagueSection" class="section hidden">
+        <h2>🏈 Select Your League</h2>
+        <div id="leaguesList"></div>
     </div>
 
-    <!-- Player Tiers -->
-    <div class="section">
-        <h2>📊 Player Tiers for Your League</h2>
-        
-        <div class="player-tier">
-            <div class="tier-title">🥇 Tier 1 Tight Ends (Draft Early!)</div>
-            <div class="tier-players">Travis Kelce, Mark Andrews, George Kittle - These become league winners with +15 per reception</div>
-        </div>
-        
-        <div class="player-tier">
-            <div class="tier-title">🥈 Tier 2 Tight Ends (Still Valuable)</div>
-            <div class="tier-players">TJ Hockenson, Kyle Pitts, Evan Engram - Significant value boost over standard scoring</div>
-        </div>
-        
-        <div class="player-tier">
-            <div class="tier-title">💥 Deep Threat WRs (60+ Yard Specialists)</div>
-            <div class="tier-players">Tyreek Hill, DK Metcalf, Mike Evans, DJ Moore, Jaylen Waddle, CeeDee Lamb</div>
-        </div>
-        
-        <div class="player-tier">
-            <div class="tier-title">🛡️ Top Defensive Backs (New Position)</div>
-            <div class="tier-players">Minkah Fitzpatrick, Derwin James, Jamal Adams - Safeties who blitz and get sacks</div>
-        </div>
+    <!-- Analysis Results -->
+    <div id="analysisSection" class="section hidden">
+        <h2>📊 League Analysis</h2>
+        <div id="analysisResults"></div>
     </div>
 
-    <!-- Weekly Strategy -->
-    <div class="section">
-        <h2>📅 Weekly Management</h2>
-        <div class="custom-rules">
-            <h3 style="color: #ffd700; margin-bottom: 15px;">🏆 Never Lose Week Strategy</h3>
-            
-            <div class="rule-item">
-                <div class="rule-icon">1</div>
-                <div><strong>Always Set Full Lineup</strong> - Never risk being lowest scorer ($5 penalty)</div>
-            </div>
-            
-            <div class="rule-item">
-                <div class="rule-icon">2</div>
-                <div><strong>Start Multiple TEs if Needed</strong> - Their bonus points can save bad weeks</div>
-            </div>
-            
-            <div class="rule-item">
-                <div class="rule-icon">3</div>
-                <div><strong>Stream Defensive Backs</strong> - Pick up blitzing safeties for 8-point sacks</div>
-            </div>
-            
-            <div class="rule-item">
-                <div class="rule-icon">4</div>
-                <div><strong>Monitor Weather</strong> - Big plays less likely in bad weather</div>
-            </div>
-        </div>
-    </div>
-
-    <!-- Trade Values -->
-    <div class="section">
-        <h2>🔄 Trade Value Guide</h2>
-        <div class="strategy-desc" style="margin-bottom: 20px;">
-            In your league, player values are completely different due to custom scoring:
-        </div>
-        
-        <div class="player-tier">
-            <div class="tier-title">📈 Overvalued in Your League</div>
-            <div class="tier-players">Elite TEs (worth RB1/WR1 value), Big-play WRs, Pass-rushing safeties</div>
-        </div>
-        
-        <div class="player-tier">
-            <div class="tier-title">📉 Standard Value Players</div>
-            <div class="tier-players">RBs, Possession WRs, QBs (reverted to standard scoring)</div>
-        </div>
-        
-        <div class="player-tier">
-            <div class="tier-title">💡 Trade Strategy</div>
-            <div class="tier-players">Trade away RBs for elite TEs. Most managers won't realize TE value yet.</div>
-        </div>
-    </div>
-
-    <!-- Quick Links -->
-    <div class="section">
-        <h2>🔗 Quick Actions</h2>
-        <button class="btn secondary" onclick="window.open('https://sleeper.app', '_blank')">🏈 Open Sleeper App</button>
-        <button class="btn secondary" onclick="calculateSeasonProjections()">📊 Calculate Season Projections</button>
-        <button class="btn" onclick="showTradeCalculator()">💹 Trade Value Calculator</button>
+    <!-- Strategy Recommendations -->
+    <div id="strategySection" class="section hidden">
+        <h2>🎯 Winning Strategy</h2>
+        <div id="strategyContent"></div>
     </div>
 </div>
 
 <script>
-    function calculateTEPoints() {
-        const receptions = document.getElementById('teReceptions').value;
-        const bonus = receptions * 15;
-        document.getElementById('teResult').textContent = `${bonus} extra points per week!`;
-    }
+    // Global variables
+    let userData = null;
+    let leagues = [];
+    let selectedLeague = null;
+    let playersData = {};
 
-    function calculateBigPlayPoints() {
-        const plays = document.getElementById('bigPlays').value;
-        const bonus = plays * 15;
-        document.getElementById('bigPlayResult').textContent = `${bonus} extra points per big play!`;
-    }
+    // Custom scoring rules
+    const CUSTOM_SCORING = {
+        TE_RECEPTION_BONUS: 15,
+        BIG_PLAY_BONUS: 15,
+        SACK_POINTS: 8,
+        WEEKLY_PENALTY: 5
+    };
 
-    function calculateSeasonProjections() {
-        alert('Season Projection: Elite TEs could score 300+ more points than in standard leagues!\n\nTravis Kelce example:\n- 80 receptions × 15 bonus = 1,200 extra points\n- That\'s like having an extra RB1 in your lineup every week!');
-    }
+    // Sleeper API wrapper
+    class SleeperAPI {
+        constructor() {
+            this.baseURL = 'https://api.sleeper.app/v1';
+        }
 
-    function showTradeCalculator() {
-        const trade = prompt('Trade Calculator:\n\nElite TE (Kelce/Andrews) = RB1 + WR2\nTier 2 TE (Hockenson/Pitts) = WR1\nDeep Threat WR = WR1 value\n\nEnter player name for custom analysis:');
-        
-        if (trade) {
-            if (trade.toLowerCase().includes('kelce')) {
-                alert('Travis Kelce Trade Value:\n\nWith +15 per reception, Kelce is worth:\n- A top-5 RB + WR2\n- Two mid-tier WR1s\n- Elite RB + promising TE\n\nHe\'s essentially a cheat code in your league!');
-            } else {
-                alert(`${trade} Analysis:\n\nCheck if they get:\n- Many receptions (if TE)\n- 60+ yard plays regularly (if WR)\n- Sacks (if DB)\n\nYour league rewards explosive plays and volume!`);
+        async request(endpoint) {
+            try {
+                const response = await fetch(`${this.baseURL}${endpoint}`);
+                if (!response.ok) throw new Error(`HTTP ${response.status}`);
+                return await response.json();
+            } catch (error) {
+                console.error('API Request failed:', error);
+                throw error;
             }
+        }
+
+        async getUser(username) {
+            return await this.request(`/user/${username}`);
+        }
+
+        async getUserLeagues(userId, season = '2024') {
+            return await this.request(`/user/${userId}/leagues/nfl/${season}`);
+        }
+
+        async getLeagueRosters(leagueId) {
+            return await this.request(`/league/${leagueId}/rosters`);
+        }
+
+        async getLeagueUsers(leagueId) {
+            return await this.request(`/league/${leagueId}/users`);
+        }
+
+        async getPlayers() {
+            return await this.request('/players/nfl');
+        }
+
+        async getNFLState() {
+            return await this.request('/state/nfl');
         }
     }
 
-    // Initialize calculators
-    calculateTEPoints();
-    calculateBigPlayPoints();
+    const api = new SleeperAPI();
 
-    console.log('Fantasy Football Custom Scoring App Loaded');
+    // Utility functions
+    function showLoading(elementId) {
+        document.getElementById(elementId).innerHTML = `
+            <div class="loading">
+                <div class="spinner"></div>
+                <p>Loading...</p>
+            </div>
+        `;
+    }
+
+    function showError(message, elementId = null) {
+        const errorHTML = `<div class="error">❌ ${message}</div>`;
+        if (elementId) {
+            document.getElementById(elementId).innerHTML = errorHTML;
+        } else {
+            document.body.insertAdjacentHTML('afterbegin', errorHTML);
+        }
+    }
+
+    function showSuccess(message, elementId = null) {
+        const successHTML = `<div class="success">✅ ${message}</div>`;
+        if (elementId) {
+            document.getElementById(elementId).innerHTML = successHTML;
+        } else {
+            document.body.insertAdjacentHTML('afterbegin', successHTML);
+        }
+    }
+
+    // Main functions
+    async function loadUserData() {
+        const username = document.getElementById('username').value.trim();
+        if (!username) {
+            showError('Please enter your Sleeper username');
+            return;
+        }
+
+        showLoading('loginSection');
+
+        try {
+            userData = await api.getUser(username);
+            if (!userData) {
+                throw new Error('User not found');
+            }
+
+            leagues = await api.getUserLeagues(userData.user_id);
+            
+            document.getElementById('loginSection').innerHTML = `
+                <div class="success">✅ Connected as ${userData.display_name || username}</div>
+            `;
+
+            displayLeagues();
+            document.getElementById('leagueSection').classList.remove('hidden');
+
+        } catch (error) {
+            showError(`Failed to load user data: ${error.message}`, 'loginSection');
+        }
+    }
+
+    function displayLeagues() {
+        if (leagues.length === 0) {
+            document.getElementById('leaguesList').innerHTML = '<p>No leagues found for 2024 season.</p>';
+            return;
+        }
+
+        const leaguesHTML = leagues.map(league => `
+            <div class="league-card" onclick="selectLeague('${league.league_id}')">
+                <div class="league-name">${league.name}</div>
+                <div class="league-details">
+                    ${league.total_rosters} teams • ${league.status} • Week ${league.settings?.playoff_week_start || 'TBD'} playoffs
+                </div>
+            </div>
+        `).join('');
+
+        document.getElementById('leaguesList').innerHTML = leaguesHTML;
+    }
+
+    async function selectLeague(leagueId) {
+        selectedLeague = leagues.find(l => l.league_id === leagueId);
+        
+        // Update UI to show selection
+        document.querySelectorAll('.league-card').forEach(card => {
+            card.classList.remove('selected');
+        });
+        event.currentTarget.classList.add('selected');
+
+        // Load players data if not already loaded
+        if (Object.keys(playersData).length === 0) {
+            showLoading('analysisSection');
+            document.getElementById('analysisSection').classList.remove('hidden');
+            
+            try {
+                playersData = await api.getPlayers();
+            } catch (error) {
+                showError('Failed to load players data', 'analysisSection');
+                return;
+            }
+        }
+
+        await analyzeLeague();
+    }
+
+    async function analyzeLeague() {
+        if (!selectedLeague) return;
+
+        showLoading('analysisResults');
+
+        try {
+            const rosters = await api.getLeagueRosters(selectedLeague.league_id);
+            const users = await api.getLeagueUsers(selectedLeague.league_id);
+            
+            // Find user's roster
+            const myRoster = rosters.find(r => r.owner_id === userData.user_id);
+            
+            // Analyze tight ends
+            const teAnalysis = analyzeTightEnds(rosters);
+            
+            // Analyze deep threats
+            const deepThreats = analyzeDeepThreats(rosters);
+            
+            // Analyze defensive backs
+            const dbAnalysis = analyzeDefensiveBacks(rosters);
+            
+            // Display results
+            displayAnalysis(teAnalysis, deepThreats, dbAnalysis, myRoster);
+            displayStrategy();
+
+        } catch (error) {
+            showError(`Analysis failed: ${error.message}`, 'analysisResults');
+        }
+    }
+
+    function analyzeTightEnds(rosters) {
+        const tightEnds = [];
+        
+        rosters.forEach(roster => {
+            roster.players?.forEach(playerId => {
+                const player = playersData[playerId];
+                if (player && player.fantasy_positions?.includes('TE')) {
+                    // Estimate value with bonus
+                    const projectedReceptions = 4; // Placeholder
+                    const bonusValue = projectedReceptions * CUSTOM_SCORING.TE_RECEPTION_BONUS;
+                    
+                    tightEnds.push({
+                        name: player.full_name,
+                        team: player.team,
+                        projectedBonus: bonusValue,
+                        ownerId: roster.owner_id
+                    });
+                }
+            });
+        });
+
+        return tightEnds.sort((a, b) => b.projectedBonus - a.projectedBonus).slice(0, 10);
+    }
+
+    function analyzeDeepThreats(rosters) {
+        const deepThreats = [];
+        const bigPlayCandidates = [
+            'Tyreek Hill', 'DK Metcalf', 'Mike Evans', 'Calvin Ridley',
+            'DJ Moore', 'Jaylen Waddle', 'CeeDee Lamb', 'Ja\'Marr Chase'
+        ];
+        
+        rosters.forEach(roster => {
+            roster.players?.forEach(playerId => {
+                const player = playersData[playerId];
+                if (player && player.fantasy_positions?.includes('WR')) {
+                    const isBigPlayThreat = bigPlayCandidates.some(name => 
+                        player.full_name?.includes(name.split(' ')[1])
+                    );
+                    
+                    if (isBigPlayThreat) {
+                        deepThreats.push({
+                            name: player.full_name,
+                            team: player.team,
+                            bigPlayPotential: 'High',
+                            ownerId: roster.owner_id
+                        });
+                    }
+                }
+            });
+        });
+
+        return deepThreats;
+    }
+
+    function analyzeDefensiveBacks(rosters) {
+        const defensiveBacks = [];
+        
+        rosters.forEach(roster => {
+            roster.players?.forEach(playerId => {
+                const player = playersData[playerId];
+                if (player && ['DB', 'CB', 'S', 'FS', 'SS'].includes(player.position)) {
+                    const sackPotential = player.position?.includes('S') ? 2.5 : 0.8;
+                    
+                    defensiveBacks.push({
+                        name: player.full_name,
+                        team: player.team,
+                        position: player.position,
+                        sackPotential: sackPotential,
+                        ownerId: roster.owner_id
+                    });
+                }
+            });
+        });
+
+        return defensiveBacks.sort((a, b) => b.sackPotential - a.sackPotential).slice(0, 8);
+    }
+
+    function displayAnalysis(teAnalysis, deepThreats, dbAnalysis, myRoster) {
+        const myPlayerIds = myRoster?.players || [];
+        const myTEs = teAnalysis.filter(te => 
+            myPlayerIds.some(pid => playersData[pid]?.full_name === te.name)
+        ).length;
+
+        document.getElementById('analysisResults').innerHTML = `
+            <div class="analysis-grid">
+                <div class="stat-card">
+                    <div class="stat-title">Your Tight Ends</div>
+                    <div class="stat-value">${myTEs}</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-title">League Teams</div>
+                    <div class="stat-value">${selectedLeague.total_rosters}</div>
+                </div>
+            </div>
+
+            <h3 style="color: #ffd700; margin: 20px 0 10px;">🎯 Top Tight Ends (Bonus Value)</h3>
+            <div class="player-list">
+                ${teAnalysis.map(te => `
+                    <div class="player-item">
+                        <div class="player-name">${te.name} (${te.team})</div>
+                        <div class="player-details">Projected bonus: +${te.projectedBonus} pts/week</div>
+                    </div>
+                `).join('')}
+            </div>
+
+            <h3 style="color: #ffd700; margin: 20px 0 10px;">💥 Deep Threat Receivers</h3>
+            <div class="player-list">
+                ${deepThreats.map(wr => `
+                    <div class="player-item">
+                        <div class="player-name">${wr.name} (${wr.team})</div>
+                        <div class="player-details">Big play potential: ${wr.bigPlayPotential}</div>
+                    </div>
+                `).join('')}
+            </div>
+
+            <h3 style="color: #ffd700; margin: 20px 0 10px;">🛡️ Top Defensive Backs</h3>
+            <div class="player-list">
+                ${dbAnalysis.map(db => `
+                    <div class="player-item">
+                        <div class="player-name">${db.name} (${db.team})</div>
+                        <div class="player-details">${db.position} • ${db.sackPotential} projected sacks</div>
+                    </div>
+                `).join('')}
+            </div>
+        `;
+
+        document.getElementById('strategySection').classList.remove('hidden');
+    }
+
+    function displayStrategy() {
+        document.getElementById('strategyContent').innerHTML = `
+            <div class="custom-rules">
+                <h3 style="color: #ffd700; margin-bottom: 15px;">🏆 Winning Strategy</h3>
+                
+                <div class="rule-item">
+                    <div class="rule-icon">1</div>
+                    <div><strong>Draft Elite TEs Early</strong> - With +15 per reception, top TEs are league winners</div>
+                </div>
+                
+                <div class="rule-item">
+                    <div class="rule-icon">2</div>
+                    <div><strong>Target Big-Play WRs</strong> - Players who get 60+ yard plays are gold</div>
+                </div>
+                
+                <div class="rule-item">
+                    <div class="rule-icon">3</div>
+                    <div><strong>Stream Defensive Backs</strong> - Required position, focus on sack-prone safeties</div>
+                </div>
+                
+                <div class="rule-item">
+                    <div class="rule-icon">4</div>
+                    <div><strong>Never Punt Weeks</strong> - $5 penalty adds up. Always field competitive lineup</div>
+                </div>
+                
+                <div class="rule-item">
+                    <div class="rule-icon">5</div>
+                    <div><strong>Trade for TE Depth</strong> - Having 2-3 startable TEs gives massive advantage</div>
+                </div>
+            </div>
+
+            <button class="btn secondary" onclick="refreshAnalysis()">🔄 Refresh Analysis</button>
+            <button class="btn" onclick="window.location.href='https://sleeper.app'">🏈 Go to Sleeper App</button>
+        `;
+    }
+
+    function refreshAnalysis() {
+        if (selectedLeague) {
+            analyzeLeague();
+        }
+    }
+
+    // Initialize app
+    document.addEventListener('DOMContentLoaded', function() {
+        console.log('Sleeper FF Manager loaded');
+    });
 </script>
 ```
 
